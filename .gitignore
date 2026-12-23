@@ -1,0 +1,19 @@
+# Personal recordings, data and weights never belong in this repository.
+recordings/
+data/
+runs/
+weights/
+*.npy
+*.npz
+*.pt
+*.safetensors
+*.mp4
+*.mov
+*.wav
+*.jsonl
+
+upstream/
+SilentKo.app/
+.venv/
+__pycache__/
+.DS_Store

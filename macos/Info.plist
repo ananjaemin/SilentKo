@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>SilentKo</string>
+<key>CFBundleIdentifier</key><string>local.silentko.studio</string>
+<key>CFBundleName</key><string>SilentKo</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.2</string>
+<key>NSCameraUsageDescription</key><string>입술을 추적하고 직접 선택한 입 주변 영상만 이 Mac에 저장합니다.</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
