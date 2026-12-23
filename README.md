@@ -4,7 +4,7 @@
 
 ![SilentKo 녹화 화면](docs/studio.png)
 
-> *SilentKo is a Korean lip-reading research prototype for Apple Silicon Macs. It records mouth crops, recognizes them offline and adapts to one speaker. Accuracy is still low, and silent speech has not been properly evaluated.*
+> *SilentKo is a Korean lip-reading research prototype for Apple Silicon Macs. It records mouth crops, recognizes them offline and adapts to one speaker. Accuracy is still low: on 20 silent sentences from one speaker, the character error rate was 80% before adaptation and 73% after.*
 
 ## 설치
 
@@ -36,7 +36,14 @@ open SilentKo.app
 
 ## 성능과 한계
 
-AI Hub 검증 자료의 화자 3명, 150문장에서 첫 후보의 문자 오류율은 **39.25%**였고, 완전히 맞은 문장은 4개였습니다. 소리 내어 말한 영상에서 오디오를 뺀 결과이며, 소리 없이 말할 때의 성능은 아직 제대로 평가하지 못했습니다. 숫자나 부정어도 틀릴 수 있으니 확인 없이 명령으로 실행하지 마세요.
+| 평가 | 문장 수 | 기본 모델 | 개인화 후 |
+|---|---:|---:|---:|
+| 소리 내어 말한 영상, 오디오 제외 (AI Hub 화자 3명) | 150 | 39.25% | - |
+| **소리 없이 말한 영상 (제작자 1명)** | 20 | **80.00%** | **72.99%** |
+
+숫자는 후보 5개 중 첫 후보의 문자 오류율이며 낮을수록 좋습니다. 소리 없이 말하면 아직 대부분 틀립니다. 개인화 전후 모두 20문장 중 1문장만 완전히 맞았습니다.
+
+무성 결과는 한 사람이 녹화한 60문장으로 학습하고 나머지 20문장으로 확인한 값입니다. 이 20문장으로 학습 횟수도 골랐기 때문에 새로운 문장에서는 오류율이 더 높을 수 있습니다. 숫자나 부정어도 틀릴 수 있으니 확인 없이 명령으로 실행하지 마세요.
 
 자세한 실험 결과와 직접 준비한 데이터로 학습하는 방법은 [Hugging Face 모델 카드](https://huggingface.co/ananjaemin/SilentKo)에 있습니다.
 
